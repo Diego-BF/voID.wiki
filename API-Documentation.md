@@ -28,7 +28,7 @@
 `public int `[`main`](#feature__tests_8cxx_1a3c04138a5bfe5d72780bb7e82a18e627)`(int argc,char ** argv)`            | 
 `public int `[`main`](#main_8cpp_1ae66f6b31b5ad750f1fe042a706a4e3d4)`()`            | 
 `public bool `[`RangeIntersect`](#_math_8cpp_1addae4387256a6f6e72c429475f7062df)`(float min0,float max0,float min1,float max1)`            | 
-`class `[`Animation`](#class_animation) | 
+[Class Animation](#class_animation) | 
 `class `[`Animator`](#class_animator) | 
 `class `[`AudioController`](#class_audio_controller) | 
 `class `[`BulletCounterScript`](#class_bullet_counter_script) | 
@@ -462,7 +462,7 @@ SCENE_HIDDEN            |
 
 #### `public bool `[`RangeIntersect`](#_math_8cpp_1addae4387256a6f6e72c429475f7062df)`(float min0,float max0,float min1,float max1)` 
 
-# class `Animation` 
+# class Animation 
 
 ```
 class Animation
